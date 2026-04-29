@@ -475,9 +475,9 @@ header {
 }
 
 .contact-phone:hover,
-.contact-phone:focus,
+.contact-phone:focus-visible,
 .contact-email:hover,
-.contact-email:focus {
+.contact-email:focus-visible {
   border-color: var(--orange);
   background: rgba(255,107,0,0.08);
   outline: 2px solid var(--orange);
@@ -582,4 +582,11 @@ body {
 .scenario-problem-en,
 .scenario-sol-en {
   word-break: break-word;
+}
+
+/* Accessibility */
+
+:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
 }
