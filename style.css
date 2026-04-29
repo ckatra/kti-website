@@ -317,3 +317,98 @@ header {
     border-left: 3px solid var(--orange);
   }
 }
+
+/* ── Service area ───────────────────────────────── */
+
+#zone {
+  padding: 40px 0;
+  background: var(--cream);
+}
+
+.zone-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.zone-icon {
+  background: var(--navy);
+  color: var(--orange);
+  border-radius: var(--radius-icon);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.zone-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.zone-fr {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.4;
+}
+
+.zone-en {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* ── Offer band ─────────────────────────────────── */
+
+#offre {
+  background: var(--orange);
+  padding: 36px 0;
+}
+
+.offre-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.offre-label-fr {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+}
+
+.offre-label-en {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.6);
+}
+
+.offre-amount {
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: clamp(3.5rem, 12vw, 6rem);
+  letter-spacing: -0.04em;
+  color: var(--white);
+  line-height: 1;
+  margin: 4px 0;
+}
+
+.offre-desc-fr {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--white);
+}
+
+.offre-desc-en {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.7);
+}
