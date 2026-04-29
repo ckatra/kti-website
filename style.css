@@ -1,0 +1,52 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,700;0,800;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap');
+
+/* Design tokens */
+:root {
+  --navy:        #163A5F;
+  --orange:      #FF6B00;
+  --cream:       #FAF6EC;
+  --navy-mid:    #2e4a66;
+  --navy-light:  #3d5470;
+  --navy-dark:   #0d2438;
+  --white:       #ffffff;
+
+  --font-head:   'Archivo', system-ui, sans-serif;
+  --font-body:   'Inter', system-ui, sans-serif;
+
+  --radius-card: 12px;
+  --radius-icon: 8px;
+  --max-w:       780px;
+}
+
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--navy-mid);
+  line-height: 1.6;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+/* Utility: centered content container */
+.container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+/* Bilingual secondary text */
+.en {
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--navy-light);
+  font-style: normal;
+}
