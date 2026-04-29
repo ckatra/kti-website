@@ -17,3 +17,11 @@ KTI_Business_Launch_Plan.docx
 canada-post-*.pdf
 files.zip
 docs/
+
+# Dropbox (project lives in Dropbox folder)
+.dropbox
+.dropbox.attr
+*.dropbox
+
+# Vercel CLI (if ever used locally)
+.vercel/
