@@ -570,3 +570,16 @@ footer {
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
+
+/* Responsive fixes */
+
+body {
+  overflow-x: hidden;
+}
+
+.scenario-problem-fr,
+.scenario-sol-fr,
+.scenario-problem-en,
+.scenario-sol-en {
+  word-break: break-word;
+}
