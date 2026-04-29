@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# Reference files (not deployed)
+reference/
+KTI_Flyer_Mockups.html
+KTI_Flyer_Mockups_v2.html
+KTI_Flyer_5x7_FrontBack.pdf
+KTI_Business_Launch_Plan.docx
+canada-post-*.pdf
+files.zip
+docs/
