@@ -25,3 +25,6 @@ docs/
 
 # Vercel CLI (if ever used locally)
 .vercel/
+
+# PDF files
+*.pdf
