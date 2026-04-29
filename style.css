@@ -412,3 +412,125 @@ header {
   font-size: 0.85rem;
   color: rgba(255,255,255,0.7);
 }
+
+/* ── Contact ────────────────────────────────────── */
+
+#contact {
+  background: var(--navy-dark);
+  padding: 56px 0;
+  color: var(--white);
+}
+
+.contact-inner {
+  text-align: center;
+}
+
+.contact-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 36px;
+}
+
+.contact-fr {
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  letter-spacing: -0.02em;
+  color: var(--white);
+}
+
+.contact-en {
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+  color: rgba(255,255,255,0.45);
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 600px) {
+  .contact-links {
+    flex-direction: row;
+    justify-content: center;
+    gap: 48px;
+  }
+}
+
+.contact-phone,
+.contact-email {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 20px 28px;
+  border: 2px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius-card);
+  transition: border-color 0.15s, background 0.15s;
+  cursor: pointer;
+}
+
+.contact-phone:hover,
+.contact-phone:focus,
+.contact-email:hover,
+.contact-email:focus {
+  border-color: var(--orange);
+  background: rgba(255,107,0,0.08);
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+}
+
+.contact-phone-label-fr,
+.contact-email-label-fr {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--orange);
+}
+
+.contact-phone-number {
+  font-family: var(--font-head);
+  font-weight: 900;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  letter-spacing: -0.02em;
+  color: var(--white);
+  line-height: 1.1;
+}
+
+.contact-email-address {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: var(--white);
+  word-break: break-all;
+}
+
+.contact-phone-label-en,
+.contact-email-label-en {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 0.05em;
+}
+
+.contact-emergency {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contact-emerg-fr {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.65);
+  font-style: italic;
+}
+
+.contact-emerg-en {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.35);
+}
